@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE weather [
+    <!ELEMENT weather (date,location,temperature)>
+    <!ELEMENT date (#PCDATA)>
+    <!ELEMENT location (city,state,country)>
+    <!ELEMENT city (#PCDATA)>
+    <!ELEMENT state (#PCDATA)>
+    <!ELEMENT country (#PCDATA)>
+    <!ATTLIST country code ID #REQUIRED>
+
+    <!ELEMENT temperature (high,low)>
+    <!ATTLIST temperature unit (Celesius|Fahrenheit) #REQUIRED>
+    <!ELEMENT high (#PCDATA)>
+    <!ELEMENT low (#PCDATA)>
+]>
+<weather>
+    <date>2026-12-03</date>
+    <location>
+        <city>Greater Noida</city>
+        <state>UP</state>
+        <country code="IN">INDIA</country>
+    </location>
+    <temperature unit="Celesius">
+        <high>30</high>
+        <low>12</low>
+    </temperature>
+</weather>

@@ -1,0 +1,43 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE email [
+    <!ELEMENT email (header, body, attachments)>
+
+    <!ELEMENT header (from, to, subject, date)>
+
+    <!ELEMENT from (#PCDATA)>
+    <!ATTLIST from email CDATA #REQUIRED>
+
+    <!ELEMENT to (#PCDATA)>
+    <!ATTLIST to email CDATA #REQUIRED>
+
+    <!ELEMENT subject (#PCDATA)>
+    <!ELEMENT date (#PCDATA)>
+
+    <!ELEMENT body (#PCDATA)>
+
+    <!ELEMENT attachments (attachment*)>
+    <!ELEMENT attachment (filename, filetype)>
+    <!ELEMENT filename (#PCDATA)>
+    <!ELEMENT filetype (#PCDATA)>
+    <!ATTLIST attachment size CDATA #IMPLIED>
+]>
+
+<email>
+    <header>
+        <from email="abc@gmail.com">ABC</from>
+        <to email="xyz@gmail.com">XYZ</to>
+        <subject>Exam Information</subject>
+        <date>2026-12-02</date>
+    </header>
+
+    <body>Tomorrow is the examination.</body>
+
+    <attachments>
+        <attachment size="200KB">
+            <filename>notes.pdf</filename>
+            <filetype>PDF</filetype>
+        </attachment>
+    </attachments>
+</email>
